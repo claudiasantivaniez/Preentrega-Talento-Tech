@@ -1,0 +1,167 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f6f8fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+#tarjeta {
+  max-width: 1100px;
+  margin: 40px auto;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+header {
+  background-image:url(https://img.freepik.com/fotos-premium/cielo-azul-nubes-sol-ilustracion-render-3d_161844-426.jpg);
+  background-size: cover;        /* la imagen ocupa todo el espacio */
+  background-position: center;   /* centrada */
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #f3f4f6;
+  color: #666;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+}
+
+.main-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px;
+}
+
+/* Productos ocupan 2/3, Carrito 1/3 */
+.main-layout > div:first-child {
+  flex: 2;
+}
+
+.main-layout > div:last-child {
+  flex: 1;
+  border-left: 2px solid #f1f5f9;
+  padding-left: 20px;
+  background-color: #f9fafb;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.producto-card h3,
+.producto-precio {
+  margin: 0 6px;
+  font-size: 0.9rem;
+}
+
+/* nombre y precio en una sola línea */
+.producto-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.producto-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.producto-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.producto-imagen {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.producto-precio {
+  font-weight: bold;
+  color: #434444;
+  margin: 8px 0;
+}
+
+button {
+  background-color: #acadaf;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #585858;
+  transform: scale(1.03);
+}
+
+.carrito-item {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+}
+
+.carrito-total {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #e0f2fe;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #0369a1;
+  text-align: right;
+}
+
+.vaciar-btn {
+  background-color: rgb(157, 158, 158);
+
+}
+
+.vaciar-btn:hover {
+  background-color: #313131;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .main-layout > div:first-child,
+  .main-layout > div:last-child {
+    flex: 1;
+    border-left: none;
+    padding-left: 0;
+  }
+}
